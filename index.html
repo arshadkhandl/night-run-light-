@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#080b12">
+  <link rel="icon" href="/favicon.svg">
+  <title>NIGHTRUN City Life</title>
+</head>
+<body>
+  <div id="app">
+    <div id="loading">NIGHTRUN<br><small>Shehar ban raha hai...</small></div>
+    <div id="hurt"></div>
+
+    <canvas id="minimap" width="170" height="170"></canvas>
+    <div id="stats">
+      <div id="money"></div>
+      <div id="stars"></div>
+      <div class="bar"><i id="health"></i></div>
+      <div id="weapon"></div>
+      <div id="clock"></div>
+    </div>
+    <div id="top-buttons">
+      <button data-tap="map">MAP</button>
+      <button data-tap="camera">CAM</button>
+      <button data-tap="pause">MENU</button>
+    </div>
+    <div id="objective"></div>
+    <div id="toast"></div>
+    <div id="banner"></div>
+    <div id="prompt"></div>
+    <div id="speedo" hidden><b id="speed">0</b> KM/H<div class="bar car"><i id="carhealth"></i></div><div class="bar nitro"><i id="nitrofill"></i></div></div>
+
+    <div id="touch">
+      <div id="stick"><div id="knob"></div></div>
+      <div class="pad foot">
+        <button data-hold="attack" data-tap="attack">ATTACK</button>
+        <button data-tap="weapon">WEAPON</button>
+        <button data-tap="jump">JUMP</button>
+        <button data-hold="run">RUN</button>
+        <button data-tap="enter" class="wide">ENTER / USE</button>
+      </div>
+      <div class="pad drive">
+        <button data-tap="horn">HORN</button>
+        <button data-tap="radio">RADIO</button>
+        <button data-hold="nitro">NITRO</button>
+        <button data-hold="drift">DRIFT</button>
+        <button data-hold="brake" class="brake">BRAKE</button>
+        <button data-hold="gas" class="gas">GAS</button>
+        <button data-tap="enter">EXIT / USE</button>
+        <button data-tap="taxi" class="taxi-only">SAWARI</button>
+      </div>
+    </div>
+
+    <div id="menu" class="overlay">
+      <div class="card">
+        <h1>NIGHTRUN</h1>
+        <p class="sub">CITY LIFE</p>
+        <p>Tum ho Arjun, shehar mein naye. Gaadi chalao, mission poore karo, paisa kamao aur police se bacho.</p>
+        <button id="continue" class="main">START GAME</button>
+        <button id="newgame">NEW GAME</button>
+        <label>Sound <select id="sound"><option value="on">On</option><option value="off">Off</option></select></label>
+        <label>Graphics <select id="quality"><option value="high">High</option><option value="low">Low (phone)</option></select></label>
+        <p class="keys">W A S D: chalo / chalao &nbsp; Shift: daudo / nitro &nbsp; Space: kood / drift &nbsp; E: gaadi, dukaan &nbsp;
+          J: maaro / goli &nbsp; Q: hathiyar &nbsp; M: map &nbsp; R: radio &nbsp; H: horn &nbsp; T: taxi &nbsp; C: camera &nbsp; Mouse drag: idhar-udhar dekho</p>
+      </div>
+    </div>
+
+    <div id="bigmap" class="overlay">
+      <div class="card map">
+        <canvas id="mapcanvas" width="720" height="720"></canvas>
+        <button id="mapclose">CLOSE MAP</button>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
