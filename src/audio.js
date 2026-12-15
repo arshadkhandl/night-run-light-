@@ -49,7 +49,16 @@ export const sfx = {
   punch() { tone(130, 0.1, "square", 0.25, 0, 60); },
   crash(v) { tone(80, 0.25, "sawtooth", Math.min(0.4, v / 60), 0, 30); },
   cash() { tone(880, 0.1, "triangle", 0.25); setTimeout(() => tone(1320, 0.18, "triangle", 0.25), 90); },
-  horn() { tone(392, 0.4, "square", 0.18); tone(494, 0.4, "square", 0.12); },
+  horn() {
+  tone(440, 0.18, "sawtooth", 0.20);
+  tone(554, 0.18, "sawtooth", 0.18);
+
+  setTimeout(() => {
+    tone(440, 0.28, "sawtooth", 0.22);
+    tone(554, 0.28, "sawtooth", 0.20);
+    tone(660, 0.28, "square", 0.08);
+  }, 140);
+},
   boom() { tone(90, 0.8, "sawtooth", 0.5, 0, 20); }
 };
 
